@@ -74,6 +74,8 @@ udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
+udp://tr3.ysagin.top:2715/announce
+
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
@@ -90,8 +92,6 @@ udp://tracker.cn.nyaa.net:6969/announce
 
 udp://tracker.corpscorp.online:80/announce
 
-udp://tracker.cyberia.is:6969/announce
-
 udp://tracker.dler.com:6969/announce
 
 udp://tracker.dler.org:6969/announce
@@ -105,8 +105,6 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
-
-udp://tracker.flatuslifir.is:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
@@ -167,4 +165,6 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 udp://whybother.torrentonline.cc:42069/announce
+
+udp://www.2600.com:6969/announce
 
